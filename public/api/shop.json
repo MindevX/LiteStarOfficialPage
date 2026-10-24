@@ -7,7 +7,7 @@
       "start": "2026-10-02",
       "end": "2028-01-01",
       "cost": {},
-      "category":"General",
+      "category":"GENERAL",
       "reward": {
         "LiteDrop": {"Grade": 0, "Quantity": 10},
         "NanoGas": {"Quantity": 1000},
@@ -25,9 +25,107 @@
       "cost": {
         "NanoGem": {"Quantity": 19}
       },
-      "category":"General",
+      "category":"STARMAN",
       "reward": {
         "Liter": {"LiterNumber": 2, "Level": 1}
+      }
+    },
+    {
+      "id": "NEW_LITER_STARMAN2",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, STARMAN을 11레벨로 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 100}
+      },
+      "category":"STARMAN",
+      "reward": {
+        "Liter": {"LiterNumber": 2, "Level": 11}
+      }
+    },
+    {
+      "id": "NEW_LITER_YPPUP1",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, YPPUP을 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 19}
+      },
+      "category":"YPPUP",
+      "reward": {
+        "Liter": {"LiterNumber": 3, "Level": 1}
+      }
+    },
+    {
+      "id": "NEW_LITER_YPPUP2",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, YPPUP을 11레벨로 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 100}
+      },
+      "category":"YPPUP",
+      "reward": {
+        "Liter": {"LiterNumber": 3, "Level": 11}
+      }
+    },
+    {
+      "id": "NEW_LITER_MINER1",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, MINER을 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 19}
+      },
+      "category":"MINER",
+      "reward": {
+        "Liter": {"LiterNumber": 4, "Level": 1}
+      }
+    },
+    {
+      "id": "NEW_LITER_MINER2",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, MINER을 11레벨로 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 100}
+      },
+      "category":"MINER",
+      "reward": {
+        "Liter": {"LiterNumber": 4, "Level": 11}
+      }
+    },
+    {
+      "id": "NEW_LITER_NYANGNYANG1",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, NYANGNYANG을 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 39}
+      },
+      "category":"NYANGNYANG",
+      "reward": {
+        "Liter": {"LiterNumber": 5, "Level": 1}
+      }
+    },
+    {
+      "id": "NEW_LITER_NYANGNYANG2",
+      "title": { "ko": "신규 라이터!"},
+      "desc": { "ko": "신규 라이터, NYANGNYANG을 11레벨로 획득하세요!"},
+      "start": "2026-10-02",
+      "end": "2027-02-01",
+      "cost": {
+        "NanoGem": {"Quantity": 150}
+      },
+      "category":"NYANGNYANG",
+      "reward": {
+        "Liter": {"LiterNumber": 5, "Level": 11}
       }
     }
   ]
