@@ -1,5 +1,5 @@
 export const servermaintenanacement = {
-    maintenancement: false,
-    ETC: new Date('2026-04-03T19:50:00'),
-    message: "기능을 추가하기 위해 잠시 점검을 시작합니다."
+    maintenancement: true,
+    ETC: new Date('4000-04-03T19:50:00'),
+    message: "서버 안정화를 위해 점검을 진행합니다"
 }
