@@ -1,5 +1,5 @@
 export const servermaintenanacement = {
     maintenancement: true,
-    ETC: new Date('2027-01-01T12:00:00'),
-    message: "서버 안정화를 위해 점검을 진행합니다"
+    ETC: new Date('2026-12-25T12:30:00'),
+    message: "서비스가 종료되었습니다. 지금까지 함께해주셔서 감사합니다. 1월 1일 배포가 중단될 예정입니다."
 }
